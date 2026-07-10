@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Consulta de Productos</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+
+<div class="contenedor">
+
+    <img src="img/oxxo.jpg" alt="Logo OXXO" class="logo">
+
+    <h1>Devoluciones Slim </h1>
+    <h1>Desechos en Tienda</h1>
+
+    <p class="bienvenida">
+        Bienvenido al Sistema de Consulta de Productos.
+        Ingrese el código correspondiente para verificar
+        la información del producto.
+    </p>
+
+    
+
+    <div class="galeria">
+        <img src="img/Gato.gif" alt="Erika">
+    </div>
+
+    <div class="fechaHora">
+        <h3>Fecha Actual</h3>
+        <p id="fecha"></p>
+
+        <h3>Hora Actual</h3>
+        <p id="hora"></p>
+    </div>
+
+    <!-- BUSCADOR DE PRODUCTOS -->
+
+<div class="buscador">
+
+
+<h2>Buscar Producto</h2>
+
+<input
+    type="text"
+    id="codigo"
+    placeholder="Ingrese código del producto">
+
+<button onclick="buscarProducto()">
+    Buscar
+</button>
+
+
+</div>
+
+<div id="resultado"></div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
